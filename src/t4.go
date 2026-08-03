@@ -6,6 +6,6 @@ func main() {
 	i := 10
 	for i > 0 {
 		i--
-		fmt.Printf(".")
+		fmt.Print(".")
 	}
 }
